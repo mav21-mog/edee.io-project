@@ -1,0 +1,6 @@
+flask
+sentence-transformers
+numpy
+PyPDF2
+ollama
+endee
